@@ -1,0 +1,25 @@
+Lignes importées 4310, valides 4297, exclues 13, montant exclu 18,493.75
+  anomalies c_montant: 3
+  anomalies c_chronologie: 3
+  anomalies c_arrete: 2
+  anomalies c_branche: 3
+  anomalies c_unique: 2
+
+Date d'arrêté 2024-12-31, facteur de queue 1.0
+Toutes  payé 8,911,824.93 | Moyenne pondérée: 4,161,576.87 | Moyenne simple: 4,216,410.45 | Pondérée 3 dernières années: 4,249,300.66
+Auto    payé 3,804,440.10 | Moyenne pondérée: 798,593.55 | Moyenne simple: 811,776.06 | Pondérée 3 dernières années: 778,466.46
+MRH     payé 2,089,885.99 | Moyenne pondérée: 495,093.71 | Moyenne simple: 501,669.45 | Pondérée 3 dernières années: 493,241.56
+RC      payé 3,017,498.84 | Moyenne pondérée: 3,107,443.56 | Moyenne simple: 3,437,699.31 | Pondérée 3 dernières années: 3,136,794.17
+
+Lignes importées 4310, valides 3569, exclues 741, montant exclu 1,861,961.07
+  anomalies c_montant: 3
+  anomalies c_chronologie: 3
+  anomalies c_arrete: 730
+  anomalies c_branche: 3
+  anomalies c_unique: 2
+
+Date d'arrêté 2023-12-31, facteur de queue 1.0
+Toutes  payé 7,068,357.61 | Moyenne pondérée: 3,672,672.88 | Moyenne simple: 3,705,816.25 | Pondérée 3 dernières années: 3,821,157.43
+Auto    payé 3,135,497.34 | Moyenne pondérée: 786,701.11 | Moyenne simple: 800,822.08 | Pondérée 3 dernières années: 787,401.91
+MRH     payé 1,674,133.47 | Moyenne pondérée: 300,188.12 | Moyenne simple: 304,772.25 | Pondérée 3 dernières années: 307,939.03
+RC      payé 2,258,726.80 | Moyenne pondérée: 3,228,413.00 | Moyenne simple: 3,485,131.84 | Pondérée 3 dernières années: 3,527,931.46
